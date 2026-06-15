@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-converter"
+version = "1.0.0"
+description = "Markdown 格式转换工具 —— 将 .md 转为 .docx / .pdf 等"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "w5851", email = "823068123@qq.com"}
+]
+keywords = ["markdown", "docx", "converter", "word"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Markup",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "python-docx>=0.8.11",
+]
+
+[project.scripts]
+md-convert = "md_converter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/w5851/md-converter"
+Repository = "https://github.com/w5851/md-converter.git"
+Issues = "https://github.com/w5851/md-converter/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
