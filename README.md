@@ -49,6 +49,14 @@ streamlit run web/streamlit_app.py
 # 推送代码后在 https://streamlit.io/cloud 关联仓库
 ```
 
+## Docker 部署
+
+```bash
+docker compose up -d --build
+```
+
+启动后访问 `http://服务器IP`。阿里云部署步骤见 `docs/deploy-alibaba.md`。
+
 ## 项目架构
 
 ```

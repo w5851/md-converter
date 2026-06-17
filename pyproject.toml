@@ -28,6 +28,11 @@ dependencies = [
     "python-docx>=0.8.11",
 ]
 
+[project.optional-dependencies]
+web = [
+    "streamlit>=1.28.0",
+]
+
 [project.scripts]
 md-convert = "md_converter.cli:main"
 

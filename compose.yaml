@@ -1,0 +1,10 @@
+name: md-converter
+
+services:
+  md-converter:
+    build: .
+    image: md-converter:latest
+    container_name: md-converter
+    restart: unless-stopped
+    ports:
+      - "80:8501"
